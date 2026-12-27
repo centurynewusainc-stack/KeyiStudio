@@ -67,3 +67,19 @@ test('小六壬默认读取本机时钟，指定 ISO 时拒绝时间归一化、
     invalid(()=>calculateXiaoliuren({at}));
   }
 });
+
+test('小六壬按北京时间跨日，不同偏移写法得到相同结果', () => {
+  const midnight = calculateXiaoliuren({at:'2024-04-14T00:00:00+08:00'});
+  for (const at of ['2024-04-13T16:00:00Z', '2024-04-13T12:00:00-04:00']) {
+    assert.deepEqual(calculateXiaoliuren({at}), midnight);
+  }
+  assert.equal(midnight.result.localDate, '2024-04-14');
+  assert.equal(midnight.result.localTime, '00:00:00');
+  assert.equal(midnight.result.hourBranch, '子');
+
+  const before = calculateXiaoliuren({at:'2024-04-13T15:59:59Z'}).result;
+  assert.equal(before.localDate, '2024-04-13');
+  assert.equal(before.localTime, '23:59:59');
+  assert.equal(before.hourBranch, '子');
+  assert.equal(midnight.result.lunarDay, before.lunarDay + 1);
+});
