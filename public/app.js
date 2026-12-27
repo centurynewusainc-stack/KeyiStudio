@@ -75,10 +75,25 @@ function renderStep(){
   '<div class="actions center">'+(coins.length===6?button('calc','查看卦象',true):button('toss','掷第'+('一二三四五六'[coins.length])+'轮',true))+(coins.length===0?button('all','一次掷完六轮'):'')+'</div>';
  }else if(method==='tarot'){
   const n=picked.length;
-  f.innerHTML='<div class="head"><h2>抽取牌面</h2><div class="tabs">'+[1,3].map(x=>'<button class="'+(x===spread?'active':'')+'" data-go="size" data-id="'+x+'">'+(x===1?'单张':'三张')+'</button>').join('')+'</div></div>'+
-  '<p>从洗好的 78 张牌中，展示 12 个位置。按顺序选 '+spread+' 张，再次点击可取消。</p>'+
-  '<div class="draw-grid">'+Array.from({length:12},(_,i)=>'<button aria-label="第 '+(i+1)+' 个牌位" data-id="'+i+'" data-go="card" aria-pressed="'+picked.includes(i)+'" class="cardback '+(picked.includes(i)?'chosen':'')+'" '+(n===spread&&!picked.includes(i)?'disabled':'')+'>'+(picked.includes(i)?picked.indexOf(i)+1:'✧')+'</button>').join('')+'</div>'+
-  '<div class="actions center">'+button('calc','翻牌　'+n+' / '+spread,true,n===spread?'':'disabled')+button('random','随机选牌')+'</div>';
+  const grid=f.querySelector('.draw-grid');
+  if(!grid){
+   f.innerHTML='<div class="head"><h2>抽取牌面</h2><div class="tabs">'+[1,3].map(x=>'<button class="'+(x===spread?'active':'')+'" data-go="size" data-id="'+x+'">'+(x===1?'单张':'三张')+'</button>').join('')+'</div></div>'+
+   '<p data-role="tarot-hint"></p>'+
+   '<div class="draw-grid">'+Array.from({length:12},(_,i)=>'<button aria-label="第 '+(i+1)+' 个牌位" data-id="'+i+'" data-go="card" class="cardback"></button>').join('')+'</div>'+
+   '<div class="actions center">'+button('calc','翻牌　'+n+' / '+spread,true,n===spread?'':'disabled')+button('random','随机选牌')+'</div>';
+  }
+  f.querySelectorAll('button[data-go="size"]').forEach(b=>b.classList.toggle('active',+b.dataset.id===spread));
+  const hint=f.querySelector('[data-role="tarot-hint"]');
+  if(hint)hint.textContent='从洗好的 78 张牌中，展示 12 个位置。按顺序选 '+spread+' 张，再次点击可取消。';
+  f.querySelectorAll('button[data-go="card"]').forEach(b=>{
+   const i=+b.dataset.id,pos=picked.indexOf(i),selected=pos!==-1;
+   b.setAttribute('aria-pressed',String(selected));
+   b.classList.toggle('chosen',selected);
+   b.disabled=n===spread&&!selected;
+   b.textContent=selected?String(pos+1):'✧';
+  });
+  const reveal=f.querySelector('button[data-go="calc"]');
+  if(reveal){reveal.textContent='翻牌　'+n+' / '+spread;reveal.disabled=n!==spread}
  }else if(method==='bazi'){
   f.innerHTML='<h2>出生资料</h2><p>请填写公历日期和北京时间。未知时辰可以改用小六壬。</p><form id="birth"><div class="fields"><label>出生日期<input id="birthdate" type="date" min="1600-01-01" required></label><label>出生时间<input type="time" id="birthtime" required></label></div><div class="actions"><button class="primary" type="submit">排出四柱</button><button type="button" data-go="quick">不知道时辰</button></div></form>';
   $('birth').onsubmit=e=>{e.preventDefault();invoke('calc')};
