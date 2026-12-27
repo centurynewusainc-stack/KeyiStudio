@@ -1,12 +1,22 @@
 # 可易 Keyi Studio
 
-**中文** · [English](README.en.md) · [AI 与古籍检索设计](docs/design.zh-CN.md) · [致谢与来源](ACKNOWLEDGMENTS.md)
+**中文** · [English](README.en.md) · [AI 与古籍检索设计](docs/design.zh-CN.md) · [致谢与来源](ACKNOWLEDGMENTS.md) · [参与贡献](CONTRIBUTING.md) · [MIT](LICENSE)
 
 可易是一款在个人电脑上运行的传统文化学习与问事笔记。写下一个具体问题，选用六爻、八字、小六壬或塔罗，查看计算依据，把不同方法得到的结果和后来的观察保存在一起。
 
 **当前为 0.1 本地原型，界面为中文。** 四种方法和回望记录可以使用。当前版本以规则、计算结果和牌面关键词提供说明，未接入大语言模型或古籍检索库。
 
 ![可易本地版首页，包含提问框、主题和四种方法](docs/images/home.png)
+
+## 第一次参与
+
+不需要先读完整个项目。试试一件可以由别人独立核对的小事。
+
+- **熟悉传统文献**：核对[既济卦示例](docs/design.zh-CN.md#example)的初九和六四，提供版本、卷篇及可以查阅的出处。欢迎指出异文或解释过度的地方。
+- **会写代码**：运行 `node examples/liuyao.mjs`，或为八字换日、闰月、无效时间补一条可复现的边界测试。
+- **想体验产品**：用虚构问题试一次“同一问题，换种方法”，告诉我们哪一步最难理解。
+
+[查看贡献指南](CONTRIBUTING.md) · [提交问题或建议](https://github.com/centurynewusainc-stack/KeyiStudio/issues/new) · [浏览已有反馈](https://github.com/centurynewusainc-stack/KeyiStudio/issues)
 
 ## 为什么做可易
 
@@ -81,3 +91,7 @@ node server.mjs
 感谢 6tail、Mingyu、Taibu 的维护者，Pamela Colman Smith、Arthur Edward Waite、Geldard、Wikimedia Commons 的贡献者，以及 Node.js、Dart、SQLite 和历代原型所用开源项目的作者。完整的[中英文致谢与来源表](ACKNOWLEDGMENTS.md)区分了运行时组件、改写规则、图像、研究对照和曾经评估的项目，并列出随仓库保留的许可文件。
 
 本项目用于传统文化学习与自我记录，不能代替现实证据或专业意见。
+
+## 许可
+
+本项目的原创代码与文档按 [MIT 许可证](LICENSE) 开放。第三方代码、数据及牌面沿用各自的许可或权利状态。请保留[来源与许可声明](ACKNOWLEDGMENTS.md)，不要推定参考过的书籍、语料与独立美术素材都可另作分发。

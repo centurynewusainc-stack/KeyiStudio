@@ -1,12 +1,22 @@
 # Keyi Studio · 可易
 
-[中文](README.md) · **English** · [AI and classical-text retrieval design](docs/design.en.md) · [Acknowledgments and sources](ACKNOWLEDGMENTS.md)
+[中文](README.md) · **English** · [AI and classical-text retrieval design](docs/design.en.md) · [Acknowledgments and sources](ACKNOWLEDGMENTS.md) · [Contribute](CONTRIBUTING.md#english) · [MIT](LICENSE)
 
 Keyi Studio is a local journal for exploring traditional Chinese practices and Tarot. Ask a question, choose a method, inspect how the result was produced, and keep observations alongside it. Several readings can belong to the same question.
 
 **Version 0.1 is a working local prototype with a Chinese interface.** Four methods and the journal work today. Explanations come from programmed rules and card keywords. The application does not yet call a language model or search a collection of classical texts.
 
 ![The Chinese home screen with a question box, a topic selector and four illustrated methods](docs/images/home.png)
+
+## Your first contribution
+
+Pick one small task someone else can verify.
+
+- **Text readers:** Check lines 1 and 4 in the [Jiji example](docs/design.en.md#example). Share the edition, locator and a source. Variants and overly confident interpretations are worth flagging.
+- **Developers:** Run `node examples/liuyao.mjs` or contribute a boundary test for day transitions, leap months or invalid times.
+- **Testers:** Try two methods on one fictional question. Tell us exactly where the workflow became confusing.
+
+[Contribution guide](CONTRIBUTING.md#english) · [Open an issue](https://github.com/centurynewusainc-stack/KeyiStudio/issues/new) · [Browse feedback](https://github.com/centurynewusainc-stack/KeyiStudio/issues)
 
 ## Why build it?
 
@@ -81,3 +91,7 @@ Generated follow-ups, additional traditions, cloud accounts, billing, community 
 Thanks to the maintainers of 6tail, Mingyu and Taibu, to Pamela Colman Smith, Arthur Edward Waite, Geldard and the contributors to Wikimedia Commons, and to the Node.js, Dart, SQLite and earlier prototype communities. The [bilingual credits and source inventory](ACKNOWLEDGMENTS.md) distinguish shipped components, adapted rules, visual assets and historical research, and link to the included notices.
 
 Keyi is intended for cultural study and personal reflection. Decisions about real events require real-world evidence and, where appropriate, professional advice.
+
+## License
+
+Original code and documentation are available under the [MIT License](LICENSE). Third-party components, datasets and card artwork retain their respective terms or status. Keep the [source notices](ACKNOWLEDGMENTS.md). Do not assume that referenced books, corpora or standalone artwork can be redistributed separately.

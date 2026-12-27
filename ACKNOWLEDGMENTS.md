@@ -45,6 +45,6 @@ We also thank the teams behind bazi-eval and fortuneteller, which were evaluated
 
 ## 4. 使用边界 · Scope of attribution
 
-本表依据当前代码、已保存的文件摘要和可追溯的历史项目记录编制。未记录的个人阅读史无法还原。第三方许可只适用于相应组件，不代表整套产品、美术、古籍整理本或现代注释可以直接再发布。
+本表依据当前代码、已保存的文件摘要和可追溯的历史项目记录编制。未记录的个人阅读史无法还原。[MIT 许可证](LICENSE)适用于项目原创代码与文档。第三方组件适用各自许可。古籍整理本、现代注释及独立美术素材须分别核对权利。
 
-This list covers identifiable references in the code and surviving project records. It cannot reconstruct undocumented personal reading. Third-party notices apply to their respective components. This repository does not grant a blanket license over the application, artwork, critical editions or modern commentary.
+This list covers identifiable references in the code and surviving project records. It cannot reconstruct undocumented personal reading. Third-party notices apply to their respective components. The [MIT License](LICENSE) covers original project code and documentation. Check the rights to standalone artwork, critical editions and modern commentary separately.
