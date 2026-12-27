@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>可易 · 问事</title><link rel="icon" href="/art/seal.svg"><link rel="stylesheet" href="/style.css"><script type="module" src="/app.js"></script></head>
+<body>
+<header><div class="top">
+ <button class="brand" data-go="home"><img src="/art/seal.svg" alt="">可易</button>
+ <nav aria-label="主要功能"><button data-go="home" id="nav-home">问事</button><button data-go="history" id="nav-history">回望</button><button data-go="guide" id="nav-guide">方法手册</button></nav>
+ <div class="device"><i></i>仅本机</div>
+</div></header>
+<main id="main"></main>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<dialog id="confirm"><h2 id="confirm-title">确认</h2><p id="confirm-info"></p><div class="actions"><button id="cancel">取消</button><button class="primary" id="continue">确定</button></div></dialog>
+<dialog id="picture"><button aria-label="关闭大图" data-go="close">×</button><img alt="牌面原图" id="big"></dialog>
+<footer><span>可易　·　个人本地版</span><span>供传统文化学习和自我记录使用，结果不预测现实。</span></footer>
+</body></html>

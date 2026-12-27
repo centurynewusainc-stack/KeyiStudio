@@ -1,0 +1,1414 @@
+{
+  "deckVersion": "rws-geldard-commons-thumbnail-v1",
+  "canonicalDeckVersion": "rws-78-card-identity-order-v1",
+  "source": "https://commons.wikimedia.org/wiki/Category:Rider-Waite-Smith_tarot_deck_(Geldard)",
+  "retrievedAt": "2026-08-25T12:20:18Z",
+  "declaredLicense": "Public domain",
+  "keywordVersion": "tarot-orientation-keywords-taibu-mit-provisional-v1",
+  "cards": [
+    {
+      "id": "major-00-fool",
+      "nameZh": "愚者",
+      "nameEn": "The Fool",
+      "upright": [
+        "新开始",
+        "冒险",
+        "天真"
+      ],
+      "reversed": [
+        "鲁莽冒失",
+        "冲动决策",
+        "缺乏计划"
+      ],
+      "image": "001-major-00-fool.png",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Fool_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "7f936c2a9ca3c5deb7a31d307c3c4aad92c7b036aa74da360673085cf52a9c11"
+    },
+    {
+      "id": "major-01-magician",
+      "nameZh": "魔术师",
+      "nameEn": "The Magician",
+      "upright": [
+        "创造力",
+        "技能",
+        "意志力"
+      ],
+      "reversed": [
+        "欺骗操控",
+        "浪费潜力",
+        "缺乏专注"
+      ],
+      "image": "002-major-01-magician.png",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Magician_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "ab61e903a18acf92a275dfb2ae6df93c811f89bfa81eca590790929cb46fe259"
+    },
+    {
+      "id": "major-02-high-priestess",
+      "nameZh": "女祭司",
+      "nameEn": "The High Priestess",
+      "upright": [
+        "直觉",
+        "神秘",
+        "内在智慧"
+      ],
+      "reversed": [
+        "忽视直觉",
+        "情感疏离",
+        "内心封闭"
+      ],
+      "image": "003-major-02-high-priestess.png",
+      "source": "https://commons.wikimedia.org/wiki/File:The_High_Priestess_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "5f6bf656ef9f2defeeb02d4a996e9521159a8cd10dc782138474a9a023c52da5"
+    },
+    {
+      "id": "major-03-empress",
+      "nameZh": "女皇",
+      "nameEn": "The Empress",
+      "upright": [
+        "丰饶",
+        "母性",
+        "创造"
+      ],
+      "reversed": [
+        "创造力受阻",
+        "过度依赖",
+        "精力耗竭"
+      ],
+      "image": "004-major-03-empress.png",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Empress_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "2beebc8ca34fb2e322704d73647c275c420fd00b89569f097b2635b1f4ef7bd3"
+    },
+    {
+      "id": "major-04-emperor",
+      "nameZh": "皇帝",
+      "nameEn": "The Emperor",
+      "upright": [
+        "权威",
+        "稳定",
+        "领导"
+      ],
+      "reversed": [
+        "滥用权力",
+        "刚愎自用",
+        "混乱失序"
+      ],
+      "image": "005-major-04-emperor.png",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Emperor_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "103f66908112f0f4b71889393b81284fd8d14f24cefce4dc00a0e3fe263d9661"
+    },
+    {
+      "id": "major-05-hierophant",
+      "nameZh": "教皇",
+      "nameEn": "The Hierophant",
+      "upright": [
+        "传统",
+        "信仰",
+        "指导"
+      ],
+      "reversed": [
+        "质疑传统",
+        "盲目顺从",
+        "教条主义"
+      ],
+      "image": "006-major-05-hierophant.png",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Hierophant_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "22302981f44994d9178df65fd5f9587c00ec776552e8758037f40166b24d6a29"
+    },
+    {
+      "id": "major-06-lovers",
+      "nameZh": "恋人",
+      "nameEn": "The Lovers",
+      "upright": [
+        "爱情",
+        "选择",
+        "和谐"
+      ],
+      "reversed": [
+        "关系不和",
+        "选择失误",
+        "沟通不畅"
+      ],
+      "image": "007-major-06-lovers.png",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Lovers_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "2a5273715b5d2ad0b98389f7a88239e430e9856b9ebe80a19146bb97c87849e6"
+    },
+    {
+      "id": "major-07-chariot",
+      "nameZh": "战车",
+      "nameEn": "The Chariot",
+      "upright": [
+        "胜利",
+        "意志",
+        "决心"
+      ],
+      "reversed": [
+        "失去控制",
+        "方向迷失",
+        "意志薄弱"
+      ],
+      "image": "008-major-07-chariot.png",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Chariot_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "d4d82670c350765a279c1644865c56133e6ebfb57d22cfa5c12526ee6267d277"
+    },
+    {
+      "id": "major-08-strength",
+      "nameZh": "力量",
+      "nameEn": "Strength",
+      "upright": [
+        "勇气",
+        "耐心",
+        "内在力量"
+      ],
+      "reversed": [
+        "软弱无力",
+        "缺乏自信",
+        "情绪失控"
+      ],
+      "image": "009-major-08-strength.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Strength_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "681504c6ec97659305b896285fb296a7155c20792986f7682e06ca20dbfa6b2a"
+    },
+    {
+      "id": "major-09-hermit",
+      "nameZh": "隐士",
+      "nameEn": "The Hermit",
+      "upright": [
+        "内省",
+        "寻求",
+        "智慧"
+      ],
+      "reversed": [
+        "过度孤立",
+        "逃避现实",
+        "迷失困惑"
+      ],
+      "image": "010-major-09-hermit.png",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Hermit_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "c91941cc988d6d5684178836ae6acd1aa21a70979ae4a96fb8cfb7bbfbda3560"
+    },
+    {
+      "id": "major-10-wheel-of-fortune",
+      "nameZh": "命运之轮",
+      "nameEn": "Wheel of Fortune",
+      "upright": [
+        "转变",
+        "机遇",
+        "命运"
+      ],
+      "reversed": [
+        "厄运挫折",
+        "抗拒变化",
+        "错失良机"
+      ],
+      "image": "011-major-10-wheel-of-fortune.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Wheel_of_Fortune_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "40a2301dd94ac0b1acc0fc1a17112bd2206a1d6bf1e4ec2996deb300d78ecfe3"
+    },
+    {
+      "id": "major-11-justice",
+      "nameZh": "正义",
+      "nameEn": "Justice",
+      "upright": [
+        "公平",
+        "真相",
+        "因果"
+      ],
+      "reversed": [
+        "不诚实",
+        "不公正",
+        "逃避责任"
+      ],
+      "image": "012-major-11-justice.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Justice_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "3d2159793d54e42759cdc93a70088e0caa9846357c8ec1dad17546129c743979"
+    },
+    {
+      "id": "major-12-hanged-man",
+      "nameZh": "倒吊人",
+      "nameEn": "The Hanged Man",
+      "upright": [
+        "牺牲",
+        "等待",
+        "新视角"
+      ],
+      "reversed": [
+        "停滞不前",
+        "抗拒改变",
+        "执着旧观念"
+      ],
+      "image": "013-major-12-hanged-man.png",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Hanged_Man_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "cb365e3eaa714ee145cf5090eaa3d0aea84e6fb75b6bc6434c9e7dbd65bd61f0"
+    },
+    {
+      "id": "major-13-death",
+      "nameZh": "死神",
+      "nameEn": "Death",
+      "upright": [
+        "结束",
+        "转变",
+        "重生"
+      ],
+      "reversed": [
+        "抗拒转变",
+        "恐惧结束",
+        "执着过去"
+      ],
+      "image": "014-major-13-death.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Death_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "93e6592a389c480edefff79d177f820fa29f985e9e99d0415930fcb0742c0ddf"
+    },
+    {
+      "id": "major-14-temperance",
+      "nameZh": "节制",
+      "nameEn": "Temperance",
+      "upright": [
+        "平衡",
+        "耐心",
+        "调和"
+      ],
+      "reversed": [
+        "失衡失调",
+        "急躁冲动",
+        "过度放纵"
+      ],
+      "image": "015-major-14-temperance.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Temperance_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "3a8be3c2c2b3986e385adb7d37acd0a4f4aee3d524666ae199cf8c4b6e40de04"
+    },
+    {
+      "id": "major-15-devil",
+      "nameZh": "恶魔",
+      "nameEn": "The Devil",
+      "upright": [
+        "束缚",
+        "欲望",
+        "物质"
+      ],
+      "reversed": [
+        "挣脱束缚",
+        "否认压抑",
+        "沉溺恶习"
+      ],
+      "image": "016-major-15-devil.png",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Devil_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "6218a7f0576325c0c4bc8c4c6a4d5a50418c02a9a7283777ab197e06e40dc8d7"
+    },
+    {
+      "id": "major-16-tower",
+      "nameZh": "塔",
+      "nameEn": "The Tower",
+      "upright": [
+        "突变",
+        "觉醒",
+        "解放"
+      ],
+      "reversed": [
+        "恐惧变革",
+        "否认问题",
+        "执着幻象"
+      ],
+      "image": "017-major-16-tower.png",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Tower_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "5b843a30e6dec420f99ddd911d37b7ca8b43b383d42f5c8795aa5dda57703ee0"
+    },
+    {
+      "id": "major-17-star",
+      "nameZh": "星星",
+      "nameEn": "The Star",
+      "upright": [
+        "希望",
+        "灵感",
+        "宁静"
+      ],
+      "reversed": [
+        "绝望失望",
+        "丧失信念",
+        "创造力受阻"
+      ],
+      "image": "018-major-17-star.png",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Star_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "49c184e54a3e07ba5870957f941a15dc408e20047b98d08d9896294d1fc15fb8"
+    },
+    {
+      "id": "major-18-moon",
+      "nameZh": "月亮",
+      "nameEn": "The Moon",
+      "upright": [
+        "幻觉",
+        "直觉",
+        "潜意识"
+      ],
+      "reversed": [
+        "幻象消散",
+        "直觉受阻",
+        "自我欺骗"
+      ],
+      "image": "019-major-18-moon.png",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Moon_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "28cf38d9d9ed8a895122993eb3fc13c8ff60c79fa22208620596b99d535a43d7"
+    },
+    {
+      "id": "major-19-sun",
+      "nameZh": "太阳",
+      "nameEn": "The Sun",
+      "upright": [
+        "成功",
+        "快乐",
+        "活力"
+      ],
+      "reversed": [
+        "短暂挫折",
+        "过度自信",
+        "缺乏清晰"
+      ],
+      "image": "020-major-19-sun.png",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Sun_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "7b66d9fa0ee8473637c2dddc61cb9f4150538961d237743cf8334b8794c0bccc"
+    },
+    {
+      "id": "major-20-judgement",
+      "nameZh": "审判",
+      "nameEn": "Judgement",
+      "upright": [
+        "觉醒",
+        "重生",
+        "召唤"
+      ],
+      "reversed": [
+        "自我怀疑",
+        "否认召唤",
+        "严苛自我批判"
+      ],
+      "image": "021-major-20-judgement.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Judgement_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "84a4904824396a44fdcd317ac841df32426d68add353a46f140a8d2727e92f93"
+    },
+    {
+      "id": "major-21-world",
+      "nameZh": "世界",
+      "nameEn": "The World",
+      "upright": [
+        "完成",
+        "整合",
+        "成就"
+      ],
+      "reversed": [
+        "目标未竟",
+        "缺乏圆满",
+        "困于循环"
+      ],
+      "image": "022-major-21-world.png",
+      "source": "https://commons.wikimedia.org/wiki/File:The_World_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "5b7515e688e44b13841f2c56a48624b9b1154b93cba56a01c5b06742b23c5bbf"
+    },
+    {
+      "id": "minor-wands-ace",
+      "nameZh": "权杖一",
+      "nameEn": "Ace of Wands",
+      "upright": [
+        "创造力",
+        "意志力",
+        "灵感"
+      ],
+      "reversed": [
+        "缺乏热情",
+        "精力不足",
+        "无聊倦怠"
+      ],
+      "image": "023-minor-wands-ace.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Ace_of_Wands_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "ef2f4573fc3284378f1402416ee0d8e9a5f4deedde524725046018d76adf3771"
+    },
+    {
+      "id": "minor-wands-two",
+      "nameZh": "权杖二",
+      "nameEn": "Two of Wands",
+      "upright": [
+        "规划",
+        "决策",
+        "远见"
+      ],
+      "reversed": [
+        "恐惧变化",
+        "犹豫不决",
+        "缺乏计划"
+      ],
+      "image": "024-minor-wands-two.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Two_of_Wands_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "568fb5de8f689ef28cef96b02a0e05795383b3691571f7950c84c6905b0609a5"
+    },
+    {
+      "id": "minor-wands-three",
+      "nameZh": "权杖三",
+      "nameEn": "Three of Wands",
+      "upright": [
+        "扩展",
+        "远见",
+        "快速成长"
+      ],
+      "reversed": [
+        "障碍阻碍",
+        "延误挫折",
+        "缺乏远见"
+      ],
+      "image": "025-minor-wands-three.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Three_of_Wands_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "14d5e2d227119423a0b7247f3d978e18c6cd5475fefab705d35fb221b764b0c9"
+    },
+    {
+      "id": "minor-wands-four",
+      "nameZh": "权杖四",
+      "nameEn": "Four of Wands",
+      "upright": [
+        "庆祝",
+        "家庭",
+        "和谐"
+      ],
+      "reversed": [
+        "缺乏支持",
+        "家庭冲突",
+        "动荡不安"
+      ],
+      "image": "026-minor-wands-four.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Four_of_Wands_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "289ee13d92b2b40bb06743b3765ca6e1ae403a226752300020ba29565f2071d8"
+    },
+    {
+      "id": "minor-wands-five",
+      "nameZh": "权杖五",
+      "nameEn": "Five of Wands",
+      "upright": [
+        "竞争",
+        "冲突",
+        "对抗"
+      ],
+      "reversed": [
+        "逃避冲突",
+        "压抑愤怒",
+        "内心矛盾"
+      ],
+      "image": "027-minor-wands-five.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Five_of_Wands_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "40d6f5d749165d084b9d1da104fead3f9430570f1d3344c312ba72440d3d303a"
+    },
+    {
+      "id": "minor-wands-six",
+      "nameZh": "权杖六",
+      "nameEn": "Six of Wands",
+      "upright": [
+        "胜利",
+        "成功",
+        "公众认可"
+      ],
+      "reversed": [
+        "过度骄傲",
+        "缺乏认可",
+        "名不副实"
+      ],
+      "image": "028-minor-wands-six.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Six_of_Wands_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "45086de7569e98e8b491bc9d350e2259b187e165b431b1ae1a12a79b77532e87"
+    },
+    {
+      "id": "minor-wands-seven",
+      "nameZh": "权杖七",
+      "nameEn": "Seven of Wands",
+      "upright": [
+        "坚守",
+        "防御",
+        "毅力"
+      ],
+      "reversed": [
+        "信心崩溃",
+        "不堪重负",
+        "放弃退让"
+      ],
+      "image": "029-minor-wands-seven.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Seven_of_Wands_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "bd5226905407151bd562a74b641643d3ab9954f0046cf3e62a01e666fdaa1f2e"
+    },
+    {
+      "id": "minor-wands-eight",
+      "nameZh": "权杖八",
+      "nameEn": "Eight of Wands",
+      "upright": [
+        "迅速行动",
+        "进展",
+        "果断决策"
+      ],
+      "reversed": [
+        "恐慌焦虑",
+        "停滞等待",
+        "进展缓慢"
+      ],
+      "image": "030-minor-wands-eight.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Eight_of_Wands_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "4103957a1c86a70e3cbec53741fc0b9d4458ee3f5197fbf75f8cc51369f90f8c"
+    },
+    {
+      "id": "minor-wands-nine",
+      "nameZh": "权杖九",
+      "nameEn": "Nine of Wands",
+      "upright": [
+        "坚韧",
+        "勇气",
+        "最后坚守"
+      ],
+      "reversed": [
+        "精疲力竭",
+        "过度防备",
+        "质疑动机"
+      ],
+      "image": "031-minor-wands-nine.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Nine_of_Wands_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "dadd8b93c39a066eee89d53b7be2681abc8332fbddcfa2da0e178674318d8d93"
+    },
+    {
+      "id": "minor-wands-ten",
+      "nameZh": "权杖十",
+      "nameEn": "Ten of Wands",
+      "upright": [
+        "责任",
+        "重担",
+        "坚持完成"
+      ],
+      "reversed": [
+        "不堪重负",
+        "过度压力",
+        "无法委托"
+      ],
+      "image": "032-minor-wands-ten.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Ten_of_Wands_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "e865ea444d34586fb2de8bf8ed1d3b84375c1b54ca493f9079570121a93ea585"
+    },
+    {
+      "id": "minor-wands-page",
+      "nameZh": "权杖侍从",
+      "nameEn": "Page of Wands",
+      "upright": [
+        "探索",
+        "热情",
+        "自由"
+      ],
+      "reversed": [
+        "缺乏方向",
+        "拖延犹豫",
+        "制造冲突"
+      ],
+      "image": "033-minor-wands-page.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Page_of_Wands_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "e93c9a011bfab8c48de7f54e93c1ee306a806014d610152c5e57ad6996ad20e3"
+    },
+    {
+      "id": "minor-wands-knight",
+      "nameZh": "权杖骑士",
+      "nameEn": "Knight of Wands",
+      "upright": [
+        "行动",
+        "冒险",
+        "无畏"
+      ],
+      "reversed": [
+        "愤怒冲动",
+        "鲁莽行事",
+        "缺乏承诺"
+      ],
+      "image": "034-minor-wands-knight.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Knight_of_Wands_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "f1c23b57e4bf12a34ca787e1cb04d7212ab5e65c492705af339d3898f6adc9cb"
+    },
+    {
+      "id": "minor-wands-queen",
+      "nameZh": "权杖王后",
+      "nameEn": "Queen of Wands",
+      "upright": [
+        "自信",
+        "决心",
+        "热情魅力"
+      ],
+      "reversed": [
+        "自私嫉妒",
+        "缺乏安全感",
+        "隐藏真我"
+      ],
+      "image": "035-minor-wands-queen.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Queen_of_Wands_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "641a45bb8b7f5f7c017718a278fea5efa6a51a79c636be91d090606b6679c8cb"
+    },
+    {
+      "id": "minor-wands-king",
+      "nameZh": "权杖国王",
+      "nameEn": "King of Wands",
+      "upright": [
+        "领导力",
+        "远见卓识",
+        "创业精神"
+      ],
+      "reversed": [
+        "冲动专断",
+        "期望过高",
+        "缺乏执行"
+      ],
+      "image": "036-minor-wands-king.png",
+      "source": "https://commons.wikimedia.org/wiki/File:King_of_Wands_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "b18e52c313b43c24ab9f3e9348499ddc382fa59b472aa74228670b39f08b60f6"
+    },
+    {
+      "id": "minor-cups-ace",
+      "nameZh": "圣杯一",
+      "nameEn": "Ace of Cups",
+      "upright": [
+        "新感情",
+        "灵性",
+        "直觉"
+      ],
+      "reversed": [
+        "情感失落",
+        "创造力受阻",
+        "内心空虚"
+      ],
+      "image": "037-minor-cups-ace.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Ace_of_Cups_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "aadbf64bda6540b7cb4674e4d2c63bdd52be8ff0735b8a8612d63f6bb16b9f27"
+    },
+    {
+      "id": "minor-cups-two",
+      "nameZh": "圣杯二",
+      "nameEn": "Two of Cups",
+      "upright": [
+        "伙伴关系",
+        "吸引",
+        "和谐"
+      ],
+      "reversed": [
+        "失衡",
+        "沟通破裂",
+        "关系紧张"
+      ],
+      "image": "038-minor-cups-two.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Two_of_Cups_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "f9f010dfcd052f627322df12e3454e46fffdbc6ab21316be165cfbe0a3ac0ec8"
+    },
+    {
+      "id": "minor-cups-three",
+      "nameZh": "圣杯三",
+      "nameEn": "Three of Cups",
+      "upright": [
+        "庆祝",
+        "友谊",
+        "合作"
+      ],
+      "reversed": [
+        "过度放纵",
+        "流言蜚语",
+        "孤立疏离"
+      ],
+      "image": "039-minor-cups-three.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Three_of_Cups_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "3519f35238bfcc00ba06c5739ec579c96883cd65ba10b7590111de5eebf98e38"
+    },
+    {
+      "id": "minor-cups-four",
+      "nameZh": "圣杯四",
+      "nameEn": "Four of Cups",
+      "upright": [
+        "冷漠",
+        "沉思",
+        "不满足"
+      ],
+      "reversed": [
+        "突然觉醒",
+        "选择快乐",
+        "接纳现实"
+      ],
+      "image": "040-minor-cups-four.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Four_of_Cups_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "33464e82bb79f0327cf0decffd5ea432a25aec1b1dd49c6f859e7366e3b8a36f"
+    },
+    {
+      "id": "minor-cups-five",
+      "nameZh": "圣杯五",
+      "nameEn": "Five of Cups",
+      "upright": [
+        "失落",
+        "悲伤",
+        "自怜"
+      ],
+      "reversed": [
+        "接受释怀",
+        "走出悲伤",
+        "找到平静"
+      ],
+      "image": "041-minor-cups-five.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Five_of_Cups_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "6b52cb39f90b7033a62c93b31d9d69f18afe0792e42ebfbab6ab0e31a74f2f20"
+    },
+    {
+      "id": "minor-cups-six",
+      "nameZh": "圣杯六",
+      "nameEn": "Six of Cups",
+      "upright": [
+        "怀旧",
+        "美好回忆",
+        "疗愈"
+      ],
+      "reversed": [
+        "向前看",
+        "离开过去",
+        "独立成长"
+      ],
+      "image": "042-minor-cups-six.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Six_of_Cups_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "05989481b17a67bb702a0332c7e984484f2842e917cd4206cd6b9817488db633"
+    },
+    {
+      "id": "minor-cups-seven",
+      "nameZh": "圣杯七",
+      "nameEn": "Seven of Cups",
+      "upright": [
+        "幻想",
+        "选择",
+        "白日梦"
+      ],
+      "reversed": [
+        "缺乏目标",
+        "注意力分散",
+        "迷茫困惑"
+      ],
+      "image": "043-minor-cups-seven.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Seven_of_Cups_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "7be6cd1fc4078562140e5e1217690e71e4689e29035694829138fc28c372dd02"
+    },
+    {
+      "id": "minor-cups-eight",
+      "nameZh": "圣杯八",
+      "nameEn": "Eight of Cups",
+      "upright": [
+        "离开",
+        "放下",
+        "寻求更深意义"
+      ],
+      "reversed": [
+        "逃避现实",
+        "恐惧改变",
+        "害怕失去"
+      ],
+      "image": "044-minor-cups-eight.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Eight_of_Cups_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "2f5cb3475b37faa3b933eecef28d3fc07350ea4a4d2d882e4edcd2f64e554628"
+    },
+    {
+      "id": "minor-cups-nine",
+      "nameZh": "圣杯九",
+      "nameEn": "Nine of Cups",
+      "upright": [
+        "满足",
+        "情感稳定",
+        "愿望成真"
+      ],
+      "reversed": [
+        "内心不满",
+        "自满自得",
+        "物质主义"
+      ],
+      "image": "045-minor-cups-nine.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Nine_of_Cups_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "764db263bbc5f99e5ae1d56f9b37cedd4f4a164b25cadf9843b486687a3ab3b4"
+    },
+    {
+      "id": "minor-cups-ten",
+      "nameZh": "圣杯十",
+      "nameEn": "Ten of Cups",
+      "upright": [
+        "幸福",
+        "圆满",
+        "梦想成真"
+      ],
+      "reversed": [
+        "梦想破碎",
+        "家庭不和",
+        "关系失调"
+      ],
+      "image": "046-minor-cups-ten.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Ten_of_Cups_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "d3a26e44e2945ad1e93a21c6f1e16fbca6bfe1a39d685e32c8f503401cf88967"
+    },
+    {
+      "id": "minor-cups-page",
+      "nameZh": "圣杯侍从",
+      "nameEn": "Page of Cups",
+      "upright": [
+        "惊喜",
+        "梦想家",
+        "敏感"
+      ],
+      "reversed": [
+        "情感不成熟",
+        "不安全感",
+        "失望沮丧"
+      ],
+      "image": "047-minor-cups-page.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Page_of_Cups_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "31226749eba93e462a18b1a096a7a3cdafb738c00588e202114c5f37360441da"
+    },
+    {
+      "id": "minor-cups-knight",
+      "nameZh": "圣杯骑士",
+      "nameEn": "Knight of Cups",
+      "upright": [
+        "追随内心",
+        "理想主义",
+        "浪漫"
+      ],
+      "reversed": [
+        "情绪化",
+        "不切实际",
+        "失望"
+      ],
+      "image": "048-minor-cups-knight.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Knight_of_Cups_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "7d8f06c5ab8a866b71426996016fa81219bf9dae736ed0f505fcdb21d025d869"
+    },
+    {
+      "id": "minor-cups-queen",
+      "nameZh": "圣杯王后",
+      "nameEn": "Queen of Cups",
+      "upright": [
+        "慈悲",
+        "平静",
+        "关怀"
+      ],
+      "reversed": [
+        "自我牺牲",
+        "不安全感",
+        "过度依赖"
+      ],
+      "image": "049-minor-cups-queen.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Queen_of_Cups_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "2d8255be78a5b7262a71235e9006c809675a429dfb7f74c3e5d8724ac42df694"
+    },
+    {
+      "id": "minor-cups-king",
+      "nameZh": "圣杯国王",
+      "nameEn": "King of Cups",
+      "upright": [
+        "情感成熟",
+        "掌控",
+        "平衡"
+      ],
+      "reversed": [
+        "冷漠疏离",
+        "情绪波动",
+        "判断失误"
+      ],
+      "image": "050-minor-cups-king.png",
+      "source": "https://commons.wikimedia.org/wiki/File:King_of_Cups_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "3abd8798071c25d3799ae400df61a64224d84fc7b3e2eb1885f221a083396f1a"
+    },
+    {
+      "id": "minor-swords-ace",
+      "nameZh": "宝剑一",
+      "nameEn": "Ace of Swords",
+      "upright": [
+        "突破",
+        "清晰",
+        "真相"
+      ],
+      "reversed": [
+        "混乱",
+        "误解",
+        "残忍"
+      ],
+      "image": "051-minor-swords-ace.png",
+      "source": "https://commons.wikimedia.org/wiki/File:One_of_Swords_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "a47babb2bdd92501ef92b15044a29ab859461119c5acff4e548bfdc9d913021d"
+    },
+    {
+      "id": "minor-swords-two",
+      "nameZh": "宝剑二",
+      "nameEn": "Two of Swords",
+      "upright": [
+        "抉择",
+        "僵局",
+        "平衡"
+      ],
+      "reversed": [
+        "逃避决定",
+        "优柔寡断",
+        "信息过载"
+      ],
+      "image": "052-minor-swords-two.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Two_of_Swords_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "52c59ab5207f3d130045c39621330f1211d53f582b5e036e926d95a8666bc862"
+    },
+    {
+      "id": "minor-swords-three",
+      "nameZh": "宝剑三",
+      "nameEn": "Three of Swords",
+      "upright": [
+        "心碎",
+        "悲伤",
+        "分离"
+      ],
+      "reversed": [
+        "恢复疗愈",
+        "释怀宽恕",
+        "走出伤痛"
+      ],
+      "image": "053-minor-swords-three.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Three_of_Swords_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "51a1e4ed834dae245d2160429dd411bf3c9871916045542778a9f51a3618586c"
+    },
+    {
+      "id": "minor-swords-four",
+      "nameZh": "宝剑四",
+      "nameEn": "Four of Swords",
+      "upright": [
+        "休息",
+        "恢复",
+        "沉思"
+      ],
+      "reversed": [
+        "焦躁不安",
+        "精疲力竭",
+        "压力过大"
+      ],
+      "image": "054-minor-swords-four.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Four_of_Swords_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "6b0bd2b741c24838df2c3991ede8433d345c7e26a62cec42bdbfe6141c6eabbe"
+    },
+    {
+      "id": "minor-swords-five",
+      "nameZh": "宝剑五",
+      "nameEn": "Five of Swords",
+      "upright": [
+        "冲突",
+        "不择手段",
+        "争斗"
+      ],
+      "reversed": [
+        "怨恨不散",
+        "渴望和解",
+        "学会宽恕"
+      ],
+      "image": "055-minor-swords-five.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Five_of_Swords_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "a999ecd65893f214d6e42ff6f0c1771a38ed9dc2911f89564e84b3d0a03fc751"
+    },
+    {
+      "id": "minor-swords-six",
+      "nameZh": "宝剑六",
+      "nameEn": "Six of Swords",
+      "upright": [
+        "过渡",
+        "离开",
+        "前行"
+      ],
+      "reversed": [
+        "情感包袱",
+        "未解问题",
+        "抗拒转变"
+      ],
+      "image": "056-minor-swords-six.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Six_of_Swords_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "2c3c5196829530c8710652d6c212d2b61cf515f2b4cc23422861f90855590d91"
+    },
+    {
+      "id": "minor-swords-seven",
+      "nameZh": "宝剑七",
+      "nameEn": "Seven of Swords",
+      "upright": [
+        "欺骗",
+        "策略",
+        "隐秘行动"
+      ],
+      "reversed": [
+        "坦白真相",
+        "重新思考",
+        "良心不安"
+      ],
+      "image": "057-minor-swords-seven.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Seven_of_Swords_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "007c6dff15d9c30bc7c4ab79af3b4048c3bed80ca23a476147664f61d254bbf7"
+    },
+    {
+      "id": "minor-swords-eight",
+      "nameZh": "宝剑八",
+      "nameEn": "Eight of Swords",
+      "upright": [
+        "困境",
+        "束缚",
+        "自我设限"
+      ],
+      "reversed": [
+        "自我接纳",
+        "新视角",
+        "重获自由"
+      ],
+      "image": "058-minor-swords-eight.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Eight_of_Swords_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "27417c5857e2a917d74187245f2b7f91695ef0da8247c892bf3538cf99b3b92d"
+    },
+    {
+      "id": "minor-swords-nine",
+      "nameZh": "宝剑九",
+      "nameEn": "Nine of Swords",
+      "upright": [
+        "焦虑",
+        "绝望",
+        "噩梦"
+      ],
+      "reversed": [
+        "重燃希望",
+        "寻求帮助",
+        "走出绝望"
+      ],
+      "image": "059-minor-swords-nine.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Nine_of_Swords_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "c2453cea5706757f3eecefbc3fff25eca70104825eaaf2ef3d07a5d96b597fe2"
+    },
+    {
+      "id": "minor-swords-ten",
+      "nameZh": "宝剑十",
+      "nameEn": "Ten of Swords",
+      "upright": [
+        "失败",
+        "崩溃",
+        "终结"
+      ],
+      "reversed": [
+        "触底反弹",
+        "否极泰来",
+        "不可避免的结束"
+      ],
+      "image": "060-minor-swords-ten.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Ten_of_Swords_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "dfa30d8e46b4568d8cff28e11ca94f55f530bc9404ded0c5a49302e3fab1fce1"
+    },
+    {
+      "id": "minor-swords-page",
+      "nameZh": "宝剑侍从",
+      "nameEn": "Page of Swords",
+      "upright": [
+        "好奇",
+        "求知",
+        "思维敏捷"
+      ],
+      "reversed": [
+        "欺骗操控",
+        "言行不一",
+        "空谈无行"
+      ],
+      "image": "061-minor-swords-page.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Page_of_Swords_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "6370eba4f0628a1a8b533e8454719f6d51e5b165674eb9450dd63fc92935d055"
+    },
+    {
+      "id": "minor-swords-knight",
+      "nameZh": "宝剑骑士",
+      "nameEn": "Knight of Swords",
+      "upright": [
+        "果断行动",
+        "直言不讳",
+        "坚定信念"
+      ],
+      "reversed": [
+        "思维混乱",
+        "精力分散",
+        "强加于人"
+      ],
+      "image": "062-minor-swords-knight.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Knight_of_Swords_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "a1b4379163be8364e3aa8acaa5ca755eea62269d9f3dbe70001e73b9c206d36e"
+    },
+    {
+      "id": "minor-swords-queen",
+      "nameZh": "宝剑王后",
+      "nameEn": "Queen of Swords",
+      "upright": [
+        "清醒判断",
+        "果断决策",
+        "坦诚沟通"
+      ],
+      "reversed": [
+        "缺乏清晰",
+        "犹豫不决",
+        "情感冷漠"
+      ],
+      "image": "063-minor-swords-queen.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Queen_of_Swords_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "6abd0037e882a9be83cad05f1517ec23db8f9052877fcc0a83b86f3eb837ee9b"
+    },
+    {
+      "id": "minor-swords-king",
+      "nameZh": "宝剑国王",
+      "nameEn": "King of Swords",
+      "upright": [
+        "理性成熟",
+        "洞察真相",
+        "公正权威"
+      ],
+      "reversed": [
+        "思维僵化",
+        "过度理性",
+        "固执己见"
+      ],
+      "image": "064-minor-swords-king.png",
+      "source": "https://commons.wikimedia.org/wiki/File:King_of_Swords_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "eecbeb2237e03bb16219d163dc806885430aeda5dd36041c9b22b41c2ba9ceeb"
+    },
+    {
+      "id": "minor-pentacles-ace",
+      "nameZh": "星币一",
+      "nameEn": "Ace of Pentacles",
+      "upright": [
+        "新财运",
+        "机遇",
+        "繁荣"
+      ],
+      "reversed": [
+        "错失机会",
+        "自我怀疑",
+        "犹豫不决"
+      ],
+      "image": "065-minor-pentacles-ace.png",
+      "source": "https://commons.wikimedia.org/wiki/File:One_of_Pentacles_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "eb94bd07f49ce50bb760968b080a35c85ee1ed8ab2dc0098b3f5c75cbcc793e1"
+    },
+    {
+      "id": "minor-pentacles-two",
+      "nameZh": "星币二",
+      "nameEn": "Two of Pentacles",
+      "upright": [
+        "平衡",
+        "适应",
+        "灵活"
+      ],
+      "reversed": [
+        "不堪重负",
+        "失衡混乱",
+        "顾此失彼"
+      ],
+      "image": "066-minor-pentacles-two.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Two_of_Pentacles_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "1beb0619d45bfd9fe94a6c11807091396d1f0cf2cc283cac62f73278b589fd81"
+    },
+    {
+      "id": "minor-pentacles-three",
+      "nameZh": "星币三",
+      "nameEn": "Three of Pentacles",
+      "upright": [
+        "团队合作",
+        "技艺",
+        "学习"
+      ],
+      "reversed": [
+        "缺乏合作",
+        "目标不一",
+        "沟通不畅"
+      ],
+      "image": "067-minor-pentacles-three.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Three_of_Pentacles_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "15cd843db8a84cf0fb73450580023e5a8d2bb74f27e90f3c771692b1ad972130"
+    },
+    {
+      "id": "minor-pentacles-four",
+      "nameZh": "星币四",
+      "nameEn": "Four of Pentacles",
+      "upright": [
+        "保守",
+        "安全感",
+        "守护资源"
+      ],
+      "reversed": [
+        "贪婪吝啬",
+        "匮乏心态",
+        "过度控制"
+      ],
+      "image": "068-minor-pentacles-four.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Four_of_Pentacles_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "30389abd8f841230caf59672d680597a86fd426dc3982cf5b9a20eaa4a276b7d"
+    },
+    {
+      "id": "minor-pentacles-five",
+      "nameZh": "星币五",
+      "nameEn": "Five of Pentacles",
+      "upright": [
+        "困难",
+        "匮乏",
+        "艰难时期"
+      ],
+      "reversed": [
+        "走出困境",
+        "逐渐恢复",
+        "重获希望"
+      ],
+      "image": "069-minor-pentacles-five.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Five_of_Pentacles_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "11e992704dbc47fe41966b484522093eac164bf9c371689fd104e7605591e3ef"
+    },
+    {
+      "id": "minor-pentacles-six",
+      "nameZh": "星币六",
+      "nameEn": "Six of Pentacles",
+      "upright": [
+        "慷慨",
+        "给予",
+        "财务稳定"
+      ],
+      "reversed": [
+        "能量失衡",
+        "施恩图报",
+        "不平等"
+      ],
+      "image": "070-minor-pentacles-six.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Six_of_Pentacles_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "ba904f152f60cc391e158939b2c9234312ec6c715c762624f219125c854e2be5"
+    },
+    {
+      "id": "minor-pentacles-seven",
+      "nameZh": "星币七",
+      "nameEn": "Seven of Pentacles",
+      "upright": [
+        "长期投资",
+        "耐心",
+        "评估"
+      ],
+      "reversed": [
+        "急于求成",
+        "进展缓慢",
+        "质疑回报"
+      ],
+      "image": "071-minor-pentacles-seven.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Seven_of_Pentacles_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "52006178af09fab03b0e0b572a77427ff71e80067c22117d424848d8d3dc21e0"
+    },
+    {
+      "id": "minor-pentacles-eight",
+      "nameZh": "星币八",
+      "nameEn": "Eight of Pentacles",
+      "upright": [
+        "技能提升",
+        "专注",
+        "精益求精"
+      ],
+      "reversed": [
+        "迷失方向",
+        "过度执着细节",
+        "视野狭隘"
+      ],
+      "image": "072-minor-pentacles-eight.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Eight_of_Pentacles_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "ea49a2f55f1db6793d6e9e1f67fa1ab86aa3699664fd5d1e1e7148af37b10243"
+    },
+    {
+      "id": "minor-pentacles-nine",
+      "nameZh": "星币九",
+      "nameEn": "Nine of Pentacles",
+      "upright": [
+        "丰收",
+        "自给自足",
+        "享受成果"
+      ],
+      "reversed": [
+        "急于求成",
+        "忽视享受",
+        "缺乏感恩"
+      ],
+      "image": "073-minor-pentacles-nine.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Nine_of_Pentacles_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "5105531aad210a9c8c048d903d0b489cc0bab5893710c8c76701db61cc2c3f6f"
+    },
+    {
+      "id": "minor-pentacles-ten",
+      "nameZh": "星币十",
+      "nameEn": "Ten of Pentacles",
+      "upright": [
+        "财富传承",
+        "家族繁荣",
+        "愿景实现"
+      ],
+      "reversed": [
+        "脱离目标",
+        "方向迷失",
+        "缺乏成就感"
+      ],
+      "image": "074-minor-pentacles-ten.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Ten_of_Pentacles_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "e6d747d5dc7f8fd2d9e6f41da981670f6fca4eb4766b6590b3e9515a8c07565c"
+    },
+    {
+      "id": "minor-pentacles-page",
+      "nameZh": "星币侍从",
+      "nameEn": "Page of Pentacles",
+      "upright": [
+        "新机遇",
+        "学习成长",
+        "潜力"
+      ],
+      "reversed": [
+        "恐惧失败",
+        "完美主义",
+        "犹豫不前"
+      ],
+      "image": "075-minor-pentacles-page.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Page_of_Pentacles_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "b2e798c79c7f9b24287e99feeaa0e3c668a273d1bd20cba69c7fcd516042b78b"
+    },
+    {
+      "id": "minor-pentacles-knight",
+      "nameZh": "星币骑士",
+      "nameEn": "Knight of Pentacles",
+      "upright": [
+        "稳步前进",
+        "坚持不懈",
+        "务实"
+      ],
+      "reversed": [
+        "急躁不耐",
+        "厌倦乏味",
+        "精力耗尽"
+      ],
+      "image": "076-minor-pentacles-knight.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Knight_of_Pentacles_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "f6909e470c2fa095c0519f242fe144e4d1ffc39f8d1d171b5de9b9c33ae65456"
+    },
+    {
+      "id": "minor-pentacles-queen",
+      "nameZh": "星币王后",
+      "nameEn": "Queen of Pentacles",
+      "upright": [
+        "务实关怀",
+        "滋养",
+        "脚踏实地"
+      ],
+      "reversed": [
+        "能量失衡",
+        "忽视身体",
+        "脱离自然"
+      ],
+      "image": "077-minor-pentacles-queen.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Queen_of_Pentacles_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "4f8c332a73db8112fa3a63cda104f79c787b2d8e700cb52bae2d3404af91919f"
+    },
+    {
+      "id": "minor-pentacles-king",
+      "nameZh": "星币国王",
+      "nameEn": "King of Pentacles",
+      "upright": [
+        "财富成就",
+        "长远成功",
+        "实干家"
+      ],
+      "reversed": [
+        "物质失衡",
+        "思维僵化",
+        "方法固执"
+      ],
+      "image": "078-minor-pentacles-king.png",
+      "source": "https://commons.wikimedia.org/wiki/File:King_of_Pentacles_(Rider-Waite_Smith_tarot_deck).png",
+      "sha256": "a19ec2337ab5067f171a0c1a766f861d8e58069de068421361fe96481c6fd632"
+    }
+  ]
+}

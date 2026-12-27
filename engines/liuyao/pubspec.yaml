@@ -1,0 +1,8 @@
+name: keyi_liuyao
+description: Single-purpose local bridge to the Keyi three-coin rules.
+publish_to: none
+version: 1.2.0
+environment:
+  sdk: ^3.13.1
+dependencies:
+  crypto: 3.0.7

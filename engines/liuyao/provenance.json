@@ -1,0 +1,62 @@
+{
+  "component": "keyi.liuyao.jingfang",
+  "implementation": "clean-room Dart translation",
+  "engineVersion": "1.2.0",
+  "rulesetVersion": "keyi-mingyu-0.1.26-bounded-v3-hidden-spirit-solar-longitude",
+  "inputSchemaVersion": "keyi.liuyao.input.v1",
+  "factsSchemaVersion": "keyi.liuyao.facts.v2",
+  "evidenceSchemaVersion": "keyi.liuyao.evidence.v2",
+  "selectionPolicyVersion": "visible-changing-then-visible-order-then-hidden-order.v1",
+  "reference": {
+    "package": "mingyu-core",
+    "version": "0.1.26",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2025 mingyu"
+  },
+  "sourceFiles": [
+    {
+      "path": "src/divination/algorithms/liuyao.ts",
+      "sha256": "d941a2feffb2b9cc7eba56f1acdb003d1b14d0f6b9278b83a49655341c267551"
+    },
+    {
+      "path": "src/divination/liuyao-evidence.ts",
+      "sha256": "d4a0ca7cbe3aaab923c87bfe2b9342f9febd849b13cfeabe99e25454261b7cbc"
+    },
+    {
+      "path": "src/divination/divination-data.ts",
+      "sha256": "274d9f10ba4b9f4ae2de9def49983f966df099e621df27628e7c4b721e8d7216"
+    },
+    {
+      "path": "src/divination/hexagram-data.ts",
+      "sha256": "f400a5f7954708e5eac8e45571b91014ca36e3009a3bc7ce9efa010757e9938d"
+    },
+    {
+      "path": "src/calendar/lunar.ts",
+      "sha256": "5f9348c02902d4ee360beb8634542f8c87a327b2f4c025a53b68f3488119ed61"
+    },
+    {
+      "path": "src/calendar/timeManager.ts",
+      "sha256": "f1dfb5f713ce9596b96a64665ac09ae95fa1f6dfc25e1947d89b6ade0980a2f1"
+    },
+    {
+      "path": "src/ganzhi/relations.ts",
+      "sha256": "33da11860e97cbc69686b3f1cfe3e2528cab681a19214d161582bfc5e34e9cc9"
+    },
+    {
+      "path": "src/ganzhi/data.ts",
+      "sha256": "8399f7b3c181f413a420b23b2f727057158ed0315fd91492c995bcd1e4adc6d9"
+    }
+  ],
+  "declaredDifferences": [
+    "visible yongshen selection is changing-first instead of Mingyu caller source-order",
+    "solar-term boundaries use low-order apparent solar longitude instead of tyme4ts ephemeris tables",
+    "the broader Mingyu evidence graph is outside this bounded closure"
+  ],
+  "sourceState": "provisional_versioned_rule_implementation",
+  "keyiSource": {
+    "branch": "codex/app-core-02-liuyao",
+    "commit": "d2313afebbd45de5ba0780e69a9234bbb99e87ef",
+    "file": "server/lib/src/liuyao_engine.dart",
+    "sha256": "09d62b72798fd94a0035a081a14647dcb67c73368b9c42bd7e9c709f7762328e"
+  }
+}

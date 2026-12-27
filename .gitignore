@@ -1,0 +1,27 @@
+# Dependency and build output
+node_modules/
+.dart_tool/
+coverage/
+*.build
+*.log
+.DS_Store
+
+# Never include personal readings, local configuration or credentials
+.env
+.env.*
+*.sqlite*
+*.db
+*.db-*
+*.pem
+*.key
+*.p12
+*.pfx
+*.mobileprovision
+.local/
+private/
+backups/
+*.bak
+
+# Retain the pre-Git local handoff and workstation audit on the originating Mac only
+/docs/磁盘核查.md
+/docs/整合边界.md
