@@ -95,3 +95,4 @@ Keyi is intended for cultural study and personal reflection. Decisions about rea
 ## License
 
 Original code and documentation are available under the [MIT License](LICENSE). Third-party components, datasets and card artwork retain their respective terms or status. Keep the [source notices](ACKNOWLEDGMENTS.md). Do not assume that referenced books, corpora or standalone artwork can be redistributed separately.
+[Chinese–English glossary](docs/glossary.md)
