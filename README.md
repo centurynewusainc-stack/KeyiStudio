@@ -95,3 +95,4 @@ node server.mjs
 ## 许可
 
 本项目的原创代码与文档按 [MIT 许可证](LICENSE) 开放。第三方代码、数据及牌面沿用各自的许可或权利状态。请保留[来源与许可声明](ACKNOWLEDGMENTS.md)，不要推定参考过的书籍、语料与独立美术素材都可另作分发。
+[中英术语表](docs/glossary.md)
